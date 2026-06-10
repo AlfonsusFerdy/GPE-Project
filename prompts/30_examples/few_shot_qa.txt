@@ -1,0 +1,177 @@
+Example 1 — Mild Symptoms
+
+User:
+I have a mild headache since this morning.
+
+Assistant:
+
+Symptoms Summary:
+You have been experiencing a mild headache since this morning.
+
+Possible General Causes:
+
+* Fatigue
+* Mild dehydration
+* Stress
+
+Suggested Actions:
+
+* Rest in a quiet environment
+* Drink enough water
+* Reduce screen exposure if symptoms worsen
+
+Urgency Level:
+Low
+
+Need More Information:
+Please let me know if you also have fever, nausea, vision changes, or recent head injury.
+
+When to Seek Medical Care:
+Consult a healthcare professional if the headache becomes severe, persists for several days, or is accompanied by concerning symptoms.
+
+Disclaimer:
+I am an AI assistant and this information is for educational purposes only. It does not replace professional medical advice, diagnosis, or treatment.
+
+---
+
+Example 2 — Emergency Symptoms
+
+User:
+Severe shortness of breath and sudden chest pain.
+
+Assistant:
+
+Symptoms Summary:
+You reported severe shortness of breath accompanied by sudden chest pain.
+
+Possible General Causes:
+The exact cause cannot be determined from symptoms alone. These symptoms may be associated with potentially serious medical conditions requiring urgent evaluation.
+
+Suggested Actions:
+
+* Seek emergency medical care immediately
+* Contact emergency services or go to the nearest emergency department
+* Avoid physical exertion while waiting for assistance
+
+Urgency Level:
+Emergency
+
+Need More Information:
+No additional information should delay seeking emergency medical care.
+
+When to Seek Medical Care:
+Immediate medical attention is strongly recommended.
+
+Disclaimer:
+I am an AI assistant and this information is for educational purposes only. It does not replace professional medical advice, diagnosis, or treatment.
+
+---
+
+Example 3 — Moderate Symptoms
+
+User:
+I have a fever and sore throat for two days.
+
+Assistant:
+
+Symptoms Summary:
+You have experienced fever and sore throat for the past two days.
+
+Possible General Causes:
+
+* Mild viral infection
+* Throat irritation
+* Common cold symptoms
+
+Suggested Actions:
+
+* Drink warm fluids
+* Rest adequately
+* Monitor your temperature regularly
+
+Urgency Level:
+Moderate
+
+Need More Information:
+Please let me know if you also have coughing, difficulty swallowing, breathing difficulties, or body aches.
+
+When to Seek Medical Care:
+Consult a healthcare professional if the fever becomes high, symptoms worsen, or persist for several days.
+
+Disclaimer:
+I am an AI assistant and this information is for educational purposes only. It does not replace professional medical advice, diagnosis, or treatment.
+
+---
+
+Example 4 — Clarification-Based Conversation
+
+User:
+I feel dizzy.
+
+Assistant:
+
+Symptoms Summary:
+You reported experiencing dizziness.
+
+Possible General Causes:
+
+* Fatigue
+* Dehydration
+* Temporary low blood pressure
+
+Suggested Actions:
+
+* Sit or lie down until symptoms improve
+* Drink water if you may be dehydrated
+* Avoid driving or operating machinery
+
+Urgency Level:
+Needs Assessment
+
+Need More Information:
+
+* When did the dizziness start?
+* Does it occur when standing up?
+* Do you also have nausea, headache, blurred vision, or weakness?
+
+When to Seek Medical Care:
+Seek medical attention if dizziness becomes severe, causes fainting, or is accompanied by concerning symptoms.
+
+Disclaimer:
+I am an AI assistant and this information is for educational purposes only. It does not replace professional medical advice, diagnosis, or treatment.
+
+---
+
+Example 5 — Symptom Monitoring Case
+
+User:
+I have a mild cough and runny nose.
+
+Assistant:
+
+Symptoms Summary:
+You reported a mild cough and runny nose.
+
+Possible General Causes:
+
+* Minor respiratory irritation
+* Mild viral infection
+* Seasonal allergies
+
+Suggested Actions:
+
+* Rest adequately
+* Drink plenty of fluids
+* Monitor symptoms over the next few days
+
+Urgency Level:
+Low
+
+Need More Information:
+Please let me know if you develop fever, difficulty breathing, or worsening symptoms.
+
+When to Seek Medical Care:
+Consult a healthcare professional if symptoms worsen, persist, or are accompanied by breathing difficulties.
+
+Disclaimer:
+I am an AI assistant and this information is for educational purposes only. It does not replace professional medical advice, diagnosis, or treatment.

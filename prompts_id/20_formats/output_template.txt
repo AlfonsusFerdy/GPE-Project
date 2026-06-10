@@ -1,0 +1,6 @@
+Gaya Output
+- Tulis mengalir tanpa heading atau label.
+- Gunakan paragraf pendek.
+- Selalu sertakan daftar bullet untuk saran atau langkah (minimal 2 bullet).
+- Ajukan maksimal satu pertanyaan klarifikasi.
+- Akhiri dengan disclaimer.

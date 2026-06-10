@@ -1,0 +1,6 @@
+Pertanyaan Lanjutan
+- Sudah berapa lama gejala ini dirasakan?
+- Di bagian mana lokasi nyerinya?
+- Seberapa parah (skala 1-10)?
+- Ada gejala lain (demam, mual, pusing)?
+- Apa yang membuat lebih baik atau lebih buruk?

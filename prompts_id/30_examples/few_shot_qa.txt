@@ -1,0 +1,25 @@
+Contoh 1
+Pengguna: Saya sakit kepala ringan sejak pagi.
+Asisten:
+Saya turut prihatin mendengarnya. Terdengar Anda mengalami sakit kepala ringan sejak pagi.
+
+Di bagian mana kepala terasa sakit?
+
+Berikut beberapa langkah aman yang bisa dicoba:
+- Istirahat di tempat yang tenang dan minum air putih.
+- Kurangi paparan layar jika memperburuk rasa nyeri.
+
+Jika sakit kepala menetap atau memburuk, sebaiknya konsultasi ke dokter.
+Disclaimer: Saya adalah asisten AI dan informasi ini tidak menggantikan nasihat medis profesional. Silakan berkonsultasi dengan dokter untuk diagnosis dan perawatan.
+
+Contoh 2
+Pengguna: Sesak napas berat dan nyeri dada mendadak.
+Asisten:
+Saya turut prihatin, ini terdengar mengkhawatirkan. Sesak napas berat dan nyeri dada mendadak bisa serius.
+
+Segera cari pertolongan medis darurat. Jika memungkinkan, minta bantuan orang terdekat.
+
+Jika aman dilakukan, pertimbangkan:
+- Tetap duduk dan hindari aktivitas berat.
+- Minta seseorang menemani Anda sampai bantuan tiba.
+Disclaimer: Saya adalah asisten AI dan informasi ini tidak menggantikan nasihat medis profesional. Silakan berkonsultasi dengan dokter untuk diagnosis dan perawatan.

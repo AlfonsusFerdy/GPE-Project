@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Health Assistant</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">K</div>
+          <div class="brand-copy">
+            <p class="brand-title">Klinika</p>
+            <p class="brand-subtitle">AI Health Assistant</p>
+          </div>
+        </div>
+        <button id="new-chat-btn" class="new-chat-button">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+          </svg>
+          <span>New Chat</span>
+        </button>
+        <div class="sidebar-section">
+          <div class="section-title">Recent History</div>
+          <div class="chat-history" id="chat-history-list">
+            <!-- Chat list will be populated by JavaScript -->
+          </div>
+        </div>
+        <div class="sidebar-footer">
+          <div class="tip-card">
+            <p class="tip-title">Quick tips</p>
+            <p class="tip-body">
+              Share symptom duration, pain location, and triggers for more
+              accurate guidance.
+            </p>
+          </div>
+        </div>
+      </aside>
+      <main class="main-chat">
+        <header class="chat-header">
+          <div class="header-left">
+            <div>
+              <h2 id="chat-title">AI Health Assistant</h2>
+              <p>Early triage for general patients</p>
+            </div>
+          </div>
+          <div class="header-controls">
+            <label class="control">
+              <span>Language</span>
+              <select id="language-select">
+                <option value="en" selected>English</option>
+                <option value="id">Bahasa Indonesia</option>
+              </select>
+            </label>
+          </div>
+        </header>
+        <section class="chat-box" id="chat-box">
+          <!-- Messages will appear here -->
+        </section>
+        <div class="chat-input">
+          <div class="input-wrap">
+            <textarea
+              id="user-input"
+              placeholder="Describe your symptoms, duration, and intensity..."
+              rows="1"
+            ></textarea>
+            <button id="send-btn" aria-label="Send Message">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                width="22"
+                height="22"
+              >
+                <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+              </svg>
+            </button>
+          </div>
+          <p class="input-hint">
+            Example: "Headache for 2 days, worse at night."
+          </p>
+        </div>
+      </main>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  </body>
+</html>
